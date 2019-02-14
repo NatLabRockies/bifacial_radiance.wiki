@@ -1,4 +1,4 @@
-This is a sidebar, on the wiki of bifacial_radiance. The possibilities are endless!
+Some common topics / explanations about how bifacial_radiance works:
 
 [World Coordinates](https://github.com/NREL/bifacial_radiance/wiki/World-coordinates)
 
