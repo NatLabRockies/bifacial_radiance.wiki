@@ -23,6 +23,8 @@ https://ieeexplore.ieee.org/abstract/document/8534404
 https://www.nrel.gov/docs/fy19osti/72039.pdf
 *  Asgharzadeh, A. et al. 2018. Bifacial PV System Performance: Investigation of Shading Conditions	(429 downloads) . 10th PV Performance Modeling Collaborative Workshop, Albuquerque, NM
 *  Asgharzadeh, A. 2018.  A Comparison Study of the Performance of South/North-facing vs East/West-facing Bifacial Modules under Shading Conditions	(199 downloads) . WCPEC-7, Waikoloa, HI.
+* Deline, C., et al., 2017. Bifacial PV Performance Models: Comparison and Field Results	(443 downloads) . BiFiPV 2017 Workshop, Konstanz, Germany
+* Deline, C., S. MacAlpine, B. Marion, F. Toor, A. Asgharzadeh and J. S. Stein (2017). “Assessment of Bifacial Photovoltaic Module Power Rating Methodologies – Inside and Out.” Journal of Photovoltaics,V. 7(2), p. 575-580.
 
 Many more here:
 https://pvpmc.sandia.gov/pv-research/bifacial-pv-project/
