@@ -12,10 +12,10 @@ IF you have found an issue / or have doubts, contact us through Issues and we'll
 ***
 
 ### Forthcoming presentations of work with/on bifacial_radiance:
-* 12th PVPMC 2019, Albuquerque: 2 presentations. More info forthcoming
-* PVSC: 1 presentation. More info forthcoming!
+* 12th PVPMC 2019 May, Albuquerque: 2 presentations. More info forthcoming
+* PVSC 2019, Chicago: 1 presentation. More info forthcoming!
 * September 2019, EU PVSEC (Marseille): 2 submissions! More info forthcoming
-* BifiPV Workshop 2019: More info forthcoming!
+* BifiPV Workshop 2019, Amsterdam: More info forthcoming!
 
 ### Articles that have used bifacial_radiance (If you have one send it our way):
 *  S. Ayala Pelaez, C. Deline, S. Macalpine, B. Marion, J. S. Stein, and R. K. Kostuk, “Comparison of bifacial solar irradiance model predictions with field validation,” IEEE J. Photovoltaics, vol. 9, no. 1, pp. 82–88, 2019.
