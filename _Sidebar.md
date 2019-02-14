@@ -1,0 +1,1 @@
+This is a sidebar, on the wiki of bifacial_radiance. The possibilities are endless!
