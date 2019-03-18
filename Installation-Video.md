@@ -14,6 +14,6 @@ Here are some of the links used/mentioned during the video. Some of the software
 
 [PVLib Github](https://github.com/pvlib/pvlib-python)
 
-[Bifacial_Radiance Wiki (examples of use and documentation)] (https://github.com/NREL/bifacial_radiance/wiki)
+[Bifacial_Radiance Wiki (examples of use and documentation)](https://github.com/NREL/bifacial_radiance/wiki)
 
 
