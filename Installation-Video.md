@@ -3,9 +3,15 @@ This video shows how to install the Bifacial_Radiance software, which is an open
 ### https://youtu.be/4A9GocfHKyM
 
 Here are some of the links used/mentioned during the video. Some of the software needed for running Bifacial_Eadiance gets updated occasionally and these links might stop working, so we suggest you google them and download the most updated version.
+
 [Bifacial_Radiance Github](https://github.com/NREL/bifacial_radiance/)
+
 [Anaconda (Python environment)](https://www.anaconda.com/download/)
+
 [Radiance Github, executable Release version](https://github.com/NREL/Radiance/releases)
+
 [Radiance support files (Jaloxa)](http://www.jaloxa.eu/resources/radiance/radwinexe.shtml)
+
 [PVLib Github](https://github.com/pvlib/pvlib-python)
+
 [Bifacial_Radiance Wiki (examples of use and documentation)] (https://github.com/NREL/bifacial_radiance/wiki)
