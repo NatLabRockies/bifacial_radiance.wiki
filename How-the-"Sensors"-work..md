@@ -1,6 +1,6 @@
 When you create the Scene (makeScene line), bifacial_radiance defines the "sensors" or "linepoints" (linepts) that it will later query when you run the analysis.
 
-[[https://github.com/NREL/bifacial_radiance/blob/master/docs/images_wiki/pointingvectors_linepoints.PNG]]
+[[https://github.com/NREL/bifacial_radiance/blob/master/docs/images_wiki/pointingvectors_linepoints2.PNG]]
 
 
 The way the Radiance irradiance measurement works: the linepoints establish a vector facing a direction, and whichever surface they encounter first they will query for irradiance. So it doesn’t matter how far or close they are from the module, as long as they intercept the desired surface. By defualt, the bifacial irradiance sensors (linepoints) are created very close to the module surface's front and rear sides, to avoid impinging in the torque tube if the simulation has one. It is important to note that since this linepoints are just 'vectors', the separation to the module surface does not really affect the outcome of the rtrace command or the irradiance output as long as you are querying the right surface (at the right location), so you could manually place them further apart if needed for your own simulations. 
