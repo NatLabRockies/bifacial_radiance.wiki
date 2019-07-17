@@ -1,8 +1,9 @@
 We often get asked what we will include in the next versions. So far, bifacial_radiance has had good success in the validation projects we've done with measured data, and this part of the work will continue, but for the most part the software provides everything we need to do these simulations, obtain shading factors and electrical mismatch, and only bells-and-whistles are left over. But here is a list, if you are curious (most of these are documented/more explained in the Github Issues), and if you have specific things that you wish to be added we always accept new ideas.
 
 Bifacial Radiance Wish List:
--Journal showing how to go from 0 to shading and electrical mismatch values (in development in docs folder!)
--Daily/Monthly albedo options / workflow. This is doable as it is now, you have to recreate the simulation each hourly step, but it'd be good to include a Journal to show this or an internal function that handles all of this.
+<ul>
+<li>-Journal showing how to go from 0 to shading and electrical mismatch values (in development in docs folder!)
+</li>-Daily/Monthly albedo options / workflow. This is doable as it is now, you have to recreate the simulation each hourly step, but it'd be good to include a Journal to show this or an internal function that handles all of this.
 -Implement clean up of results before saving CSVs (function to clean available but user must call it afterwards).
 -PVMismatch option on GUI
 -Easier scan function for full module irradiance distribution, not just slope. (Journals in Docs\ show how to hack this)
@@ -18,3 +19,5 @@ Bifacial Radiance Wish List:
 -Gencumsky tracking stardt enddt working
 -Clean scene definitions ~ approx 4 of them on trackerdict
 -Modifiable module thickness
+
+</ul>
