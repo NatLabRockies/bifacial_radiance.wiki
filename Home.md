@@ -8,6 +8,8 @@ Welcome to the bifacial_radiance wiki! Here we try to answer some of the common 
 
 [How the sensors work](https://github.com/NREL/bifacial_radiance/wiki/How-the-%22Sensors%22-work.)
 
+[Future Features](https://github.com/NREL/bifacial_radiance/wiki/Future-Features)
+
 IF you have found an issue / or have doubts, contact us through Issues and we'll try to help!
 
 
