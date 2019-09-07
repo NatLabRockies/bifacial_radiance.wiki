@@ -1,3 +1,16 @@
+October 17, 9 AM, through GotoWebinar.
+
+More info to come, but you can register here:
+
+https://register.gotowebinar.com/register/4472128707340001292
+
+
+
+
+++++
+
+HOME
+
 Welcome to the bifacial_radiance wiki! Here we try to answer some of the common questions we get by e-mail, as well as explain some of the tricks to better use and understand bifacial_radiance.
 
 [Installation Video](https://github.com/NREL/bifacial_radiance/wiki/Installation-Video)
