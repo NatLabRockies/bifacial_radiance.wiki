@@ -1,3 +1,5 @@
+Bifacial_Radiance Training: Oct. 17, 9 AM MT (GMT  6)
+
 October 17, 9 AM, through GotoWebinar.
 
 More info to come, but you can register here:
