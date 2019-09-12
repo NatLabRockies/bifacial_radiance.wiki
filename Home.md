@@ -1,14 +1,14 @@
-![banner](docs/images_wiki/banner.jpg)
-
 <h1> Bifacial_Radiance Training: Oct. 17, 9 AM MT (GMT  6) </h1>
 
 October 17, 9 AM, through GotoWebinar.
 
-More info to come, but you can register here:
+Register here:
 
-https://register.gotowebinar.com/register/4472128707340001292
+<h3> https://register.gotowebinar.com/register/4472128707340001292 </h3>
 
 
+
+![banner](docs/images_wiki/Bifacial_Training.PNG)
 
 
 ++++
