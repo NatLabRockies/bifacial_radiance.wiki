@@ -7,6 +7,8 @@ Register here:
 <h3> https://register.gotowebinar.com/register/4472128707340001292 </h3>
 
 
+![](https://github.com/NREL/bifacial_radiance/blob/master/docs/images_wiki/Bifacial_Training.PNG)
+
 
 
 
