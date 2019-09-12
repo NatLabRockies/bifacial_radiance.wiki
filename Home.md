@@ -8,10 +8,9 @@ Register here:
 
 
 
-![banner](https://github.com/NREL/bifacial_radiance/docs/images_wiki/Bifacial_Training.PNG)
 
 
-++++
+<hr>
 
 HOME
 
