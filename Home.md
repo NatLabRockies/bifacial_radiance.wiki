@@ -38,9 +38,9 @@ IF you have found an issue / or have doubts, contact us through Issues and we'll
 
 ***
 
-### Forthcoming presentations of work with/on bifacial_radiance:
+### Latest presentations of work with/on bifacial_radiance:
 •	 Deline, C., et al. 2019. Bifacial Tracking Testbed at NREL. 6th BifiPV Workshop, 16-18 September 2019 Amsterdam, Netherlands
-•	 Ayala Pelaez, S., et al. 2019. Bifacial PV System Mismatch Loss Estimation. 6th BifiPV Workshop, 16-18 September 2019 Amsterdam, Netherlands
+•	 Ayala Pelaez, S., et al. 2019. Bifacial PV System Mismatch Loss Estimation. 6th BifiPV Workshop, 16-18 September 2019 Amsterdam, Netherlands. [PDF of Poster here.](https://www.nrel.gov/docs/fy19osti/74831.pdf). 
 •	 Deline, C., et al. 2019. Bifacial PV System Mismatch Loss Estimation and Parameterization. 36th EU PVSEC, 09-13 September 2019 Marseille, France
 •	 Stein, J. et al. 2019. HPC Optimization of Bifacial Systems. 36th EU PVSEC, 09-13 September 2019 Marseille, France
 
