@@ -1,22 +1,3 @@
-<h1> Bifacial_Radiance Training: Oct. 17, 9 AM MT (GMT  6) </h1>
-
-October 17, 9 AM, through GotoWebinar.
-
-Register here:
-
-<h3> https://register.gotowebinar.com/register/4472128707340001292 </h3>
-
-Description: Learn to model bifacial fields using bifacial_radiance. This software-oriented webinar will cover the basics of opening and running simulations in the Visual Interface, as well as working with scripts for more specific simulations with the help of the jupyter journals and other tricks. The methodology and framework over which bifacial_radiance has been created will also be covered -- how files are created and how they interact, how the scene geometry works, etc. 
-More material and description to come.
-
-Video will be uploaded afterwards. If you want to follow along, make sure you have installed the software before the seminar (youtube instructions available [here](https://youtu.be/4A9GocfHKyM)
-
-
-![](https://github.com/NREL/bifacial_radiance/blob/master/docs/images_wiki/Bifacial_Training.PNG)
-
-
-
-
 <hr>
 
 HOME
