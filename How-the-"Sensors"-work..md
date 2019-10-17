@@ -7,7 +7,4 @@ The way the Radiance irradiance measurement works: the linepoints establish a ve
 
 You can select which module you will get data from with ModWanted and RowWanted. By Default, ModWanted and Rowwanted are located at the middle of the array. Looking at your irr_Whatevertitle.csv OUTPUT file on the results folder: if you have a 3 modules x 3 rows setup, it will query module 2 in row 2 (the mattype column on your CSV should say something like a1.1.... , for aMODWANTED.aROWWANTED but indexed starting on 0)
 
-[[https://github.com/NREL/bifacial_radiance/blob/master/docs/images_wiki/v3_newsensors.PNG]]
-
-The sensor coordinates on your output csv files will follow the center line of the panel's slope, querying as many points as you requested in numsensors. If your mnodule's azimuth is East, for this case you'll probably find that your Y values are all 0, since the center module will coincide with the 0,0 coordinate; and you will also notice that half your sensors in X will have negative values and the other half will have positive values. 
-
+The sensor coordinates on your output csv files will follow the center line of the panel's slope, querying as many points as you requested in numsensors. If your module's azimuth is East, for this case you'll probably find that your Y values are all 0, since the center module will coincide with the 0,0 coordinate; and you will also notice that half your sensors in X will have positive values and the other half will have negative values, as it will sample from the bottom of the module up. 
