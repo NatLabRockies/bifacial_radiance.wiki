@@ -15,15 +15,15 @@ IF you have found an issue / or have doubts, contact us through Issues and we'll
 
 
 ### Latest presentations of work with/on bifacial_radiance:
-•	 Deline, C., et al. 2019. Bifacial Tracking Testbed at NREL. 6th BifiPV Workshop, 16-18 September 2019 Amsterdam, Netherlands
-•	 Ayala Pelaez, S., et al. 2019. Bifacial PV System Mismatch Loss Estimation. 6th BifiPV Workshop, 16-18 September 2019 Amsterdam, Netherlands. https://www.nrel.gov/docs/fy19osti/74831.pdf 
-•	 Deline, C., et al. 2019. Bifacial PV System Mismatch Loss Estimation and Parameterization. 36th EU PVSEC, Marseille, France. Pre-print proceedings: https://www.nrel.gov/docs/fy20osti/73541.pdf Slides: https://www.nrel.gov/docs/fy19osti/74885.pdf
-•	 Stein, J. et al. 2019. HPC Optimization of Bifacial Systems. 36th EU PVSEC, 09-13 September 2019 Marseille, France
+* Deline, C., et al. 2019. Bifacial Tracking Testbed at NREL. 6th BifiPV Workshop, 16-18 September 2019 Amsterdam, Netherlands
+* Ayala Pelaez, S., et al. 2019. Bifacial PV System Mismatch Loss Estimation. 6th BifiPV Workshop, 16-18 September 2019 Amsterdam, Netherlands. https://www.nrel.gov/docs/fy19osti/74831.pdf 
+* Deline, C., et al. 2019. Bifacial PV System Mismatch Loss Estimation and Parameterization. 36th EU PVSEC, Marseille, France. Pre-print proceedings: https://www.nrel.gov/docs/fy20osti/73541.pdf Slides: https://www.nrel.gov/docs/fy19osti/74885.pdf 
+* Stein, J. et al. 2019. HPC Optimization of Bifacial Systems. 36th EU PVSEC, 09-13 September 2019 Marseille, France
 
 
 ### Articles that have used bifacial_radiance (If you have one send it our way):
 * PVSC 46, June 2019 at Chicago Plenary: "Bifacial PV system performance: separating fact from fiction". Slides: https://www.nrel.gov/docs/fy19osti/74090.pdf
-* PVSC 46, June 2019 at Chicago: "Effect of torque-tube parameters on rear-irradiance and rear-shading loss for bifacial PV performance on 1-axis tracking systems". Pre-print Proceedings: https://www.nrel.gov/docs/fy20osti/73203.pdf Slides: https://www.nrel.gov/docs/fy19osti/74236.pdf  
+* PVSC 46, June 2019 Oral presentation @ Chicago: "Effect of torque-tube parameters on rear-irradiance and rear-shading loss for bifacial PV performance on 1-axis tracking systems". Pre-print Proceedings: https://www.nrel.gov/docs/fy20osti/73203.pdf Slides: https://www.nrel.gov/docs/fy19osti/74236.pdf  
 *  12th PVPMC May 2019, Albuquerque: "The Subtle Art of Bifacial Performance Modeling". https://pvpmc.sandia.gov/download/7213/ or https://www.nrel.gov/docs/fy19osti/74009.pdf
 *  S. Ayala Pelaez, C. Deline, S. Macalpine, B. Marion, J. S. Stein, and R. K. Kostuk, “Comparison of bifacial solar irradiance model predictions with field validation,” IEEE J. Photovoltaics, vol. 9, no. 1, pp. 82–88, 2019.
 https://ieeexplore.ieee.org/abstract/document/8534404
