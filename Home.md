@@ -13,6 +13,12 @@ IF you have found an issue / or have doubts, contact us through Issues and we'll
 
 <hr>
 
+### Webinar Training:
+
+We are still working on uploading the video of the webinar from Oct. 17, 2019 with ADA compliance. In the meantime, here are the slides! 
+https://www.nrel.gov/docs/fy20osti/75218.pdf
+
+<hr>
 
 ### Latest presentations of work with/on bifacial_radiance:
 * Deline, C., et al. 2019. Bifacial Tracking Testbed at NREL. 6th BifiPV Workshop, 16-18 September 2019 Amsterdam, Netherlands
