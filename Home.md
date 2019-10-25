@@ -15,8 +15,7 @@ IF you have found an issue / or have doubts, contact us through Issues and we'll
 
 ### Webinar Training:
 
-We are still working on uploading the video of the webinar from Oct. 17, 2019 with ADA compliance. In the meantime, here are the slides! 
-https://www.nrel.gov/docs/fy20osti/75218.pdf
+If you want to understand the framework over which bifacial_radiance was created, how to work with the code, jupyter notebooks and GUI, we suggest you look at our [Tutorial Webinar](https://www.youtube.com/watch?v=1X9L-R-RVGA), with the [slides available here](https://www.nrel.gov/docs/fy20osti/75218.pdf).
 
 <hr>
 
