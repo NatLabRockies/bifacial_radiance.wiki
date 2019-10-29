@@ -20,10 +20,10 @@ If you want to understand the framework over which bifacial_radiance was created
 <hr>
 
 ### Latest presentations of work with/on bifacial_radiance:
-* Deline, C., et al. 2019. Bifacial Tracking Testbed at NREL. 6th BifiPV Workshop, 16-18 September 2019 Amsterdam, Netherlands
+* Deline, C., et al. 2019. Bifacial Tracking Testbed at NREL. 6th BifiPV Workshop, 16-18 September 2019 Amsterdam, Netherlands. http://bifipv-workshop.com/fileadmin/layout/images/bifiPV/presentations2019/bifiPV2019_POSTER_NREL_Deline.pdf
 * Ayala Pelaez, S., et al. 2019. Bifacial PV System Mismatch Loss Estimation. 6th BifiPV Workshop, 16-18 September 2019 Amsterdam, Netherlands. https://www.nrel.gov/docs/fy19osti/74831.pdf 
 * Deline, C., et al. 2019. Bifacial PV System Mismatch Loss Estimation and Parameterization. 36th EU PVSEC, Marseille, France. Pre-print proceedings: https://www.nrel.gov/docs/fy20osti/73541.pdf Slides: https://www.nrel.gov/docs/fy19osti/74885.pdf 
-* Stein, J. et al. 2019. HPC Optimization of Bifacial Systems. 36th EU PVSEC, 09-13 September 2019 Marseille, France
+* Stein, J. et al. 2019. HPC Optimization of Bifacial Systems. 36th EU PVSEC, 09-13 September 2019 Marseille, France. https://pvpmc.sandia.gov/download/7546/
 
 
 ### Articles that have used bifacial_radiance (If you have one send it our way):
